@@ -35,4 +35,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0746-min-cost-climbing-stairs](https://github.com/Ashmit565/DSA/tree/master/0746-min-cost-climbing-stairs) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Ashmit565/DSA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
