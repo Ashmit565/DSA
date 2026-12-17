@@ -35,8 +35,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0746-min-cost-climbing-stairs](https://github.com/Ashmit565/DSA/tree/master/0746-min-cost-climbing-stairs) |
+| [3701-compute-alternating-sum](https://github.com/Ashmit565/DSA/tree/master/3701-compute-alternating-sum) |
 ## Graph Theory
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Ashmit565/DSA/tree/master/1791-find-center-of-star-graph) |
+## Simulation
+|  |
+| ------- |
+| [3701-compute-alternating-sum](https://github.com/Ashmit565/DSA/tree/master/3701-compute-alternating-sum) |
 <!---LeetCode Topics End-->
