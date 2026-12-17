@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/Ashmit565/DSA/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/Ashmit565/DSA/tree/master/0070-climbing-stairs) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/Ashmit565/DSA/tree/master/3726-remove-zeros-in-decimal-representation) |
 ## String
 |  |
 | ------- |
@@ -44,4 +45,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3701-compute-alternating-sum](https://github.com/Ashmit565/DSA/tree/master/3701-compute-alternating-sum) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/Ashmit565/DSA/tree/master/3726-remove-zeros-in-decimal-representation) |
 <!---LeetCode Topics End-->
