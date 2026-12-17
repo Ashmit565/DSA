@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Ashmit565/DSA/tree/master/0013-roman-to-integer) |
+| [3794-reverse-string-prefix](https://github.com/Ashmit565/DSA/tree/master/3794-reverse-string-prefix) |
 ## Linked List
 |  |
 | ------- |
@@ -53,4 +54,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/Ashmit565/DSA/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
+## Two Pointers
+|  |
+| ------- |
+| [3794-reverse-string-prefix](https://github.com/Ashmit565/DSA/tree/master/3794-reverse-string-prefix) |
 <!---LeetCode Topics End-->
