@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/Ashmit565/DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [3701-compute-alternating-sum](https://github.com/Ashmit565/DSA/tree/master/3701-compute-alternating-sum) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ashmit565/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/Ashmit565/DSA/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 ## Graph Theory
 |  |
 | ------- |
@@ -48,4 +49,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3701-compute-alternating-sum](https://github.com/Ashmit565/DSA/tree/master/3701-compute-alternating-sum) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Ashmit565/DSA/tree/master/3726-remove-zeros-in-decimal-representation) |
+## Sorting
+|  |
+| ------- |
+| [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/Ashmit565/DSA/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 <!---LeetCode Topics End-->
