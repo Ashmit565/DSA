@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/Ashmit565/DSA/tree/master/0013-roman-to-integer) |
 | [0290-word-pattern](https://github.com/Ashmit565/DSA/tree/master/0290-word-pattern) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Ashmit565/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [3794-reverse-string-prefix](https://github.com/Ashmit565/DSA/tree/master/3794-reverse-string-prefix) |
 ## Linked List
 |  |
@@ -59,5 +60,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0345-reverse-vowels-of-a-string](https://github.com/Ashmit565/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [3794-reverse-string-prefix](https://github.com/Ashmit565/DSA/tree/master/3794-reverse-string-prefix) |
 <!---LeetCode Topics End-->
