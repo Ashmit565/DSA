@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Ashmit565/DSA/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/Ashmit565/DSA/tree/master/0070-climbing-stairs) |
 | [0412-fizz-buzz](https://github.com/Ashmit565/DSA/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/Ashmit565/DSA/tree/master/0415-add-strings) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Ashmit565/DSA/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ashmit565/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## String
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/Ashmit565/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/Ashmit565/DSA/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/Ashmit565/DSA/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/Ashmit565/DSA/tree/master/0415-add-strings) |
 | [3794-reverse-string-prefix](https://github.com/Ashmit565/DSA/tree/master/3794-reverse-string-prefix) |
 ## Linked List
 |  |
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Ashmit565/DSA/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/Ashmit565/DSA/tree/master/0415-add-strings) |
 | [3701-compute-alternating-sum](https://github.com/Ashmit565/DSA/tree/master/3701-compute-alternating-sum) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Ashmit565/DSA/tree/master/3726-remove-zeros-in-decimal-representation) |
 ## Sorting
