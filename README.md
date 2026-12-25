@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Ashmit565/DSA/tree/master/0070-climbing-stairs) |
 | [0412-fizz-buzz](https://github.com/Ashmit565/DSA/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Ashmit565/DSA/tree/master/0415-add-strings) |
+| [0672-bulb-switcher-ii](https://github.com/Ashmit565/DSA/tree/master/0672-bulb-switcher-ii) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Ashmit565/DSA/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ashmit565/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## String
@@ -75,4 +76,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/Ashmit565/DSA/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/Ashmit565/DSA/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Ashmit565/DSA/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Ashmit565/DSA/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
