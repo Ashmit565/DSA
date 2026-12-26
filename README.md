@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Ashmit565/DSA/tree/master/0013-roman-to-integer) |
 | [0290-word-pattern](https://github.com/Ashmit565/DSA/tree/master/0290-word-pattern) |
 | [0389-find-the-difference](https://github.com/Ashmit565/DSA/tree/master/0389-find-the-difference) |
+| [3842-toggle-light-bulbs](https://github.com/Ashmit565/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3701-compute-alternating-sum](https://github.com/Ashmit565/DSA/tree/master/3701-compute-alternating-sum) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ashmit565/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/Ashmit565/DSA/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Ashmit565/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Graph Theory
 |  |
 | ------- |
@@ -62,11 +64,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/Ashmit565/DSA/tree/master/0415-add-strings) |
 | [3701-compute-alternating-sum](https://github.com/Ashmit565/DSA/tree/master/3701-compute-alternating-sum) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Ashmit565/DSA/tree/master/3726-remove-zeros-in-decimal-representation) |
+| [3842-toggle-light-bulbs](https://github.com/Ashmit565/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/Ashmit565/DSA/tree/master/0389-find-the-difference) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/Ashmit565/DSA/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Ashmit565/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
