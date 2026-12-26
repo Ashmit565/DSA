@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Ashmit565/DSA/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Ashmit565/DSA/tree/master/0415-add-strings) |
 | [0672-bulb-switcher-ii](https://github.com/Ashmit565/DSA/tree/master/0672-bulb-switcher-ii) |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Ashmit565/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Ashmit565/DSA/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ashmit565/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## String
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/Ashmit565/DSA/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/Ashmit565/DSA/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Ashmit565/DSA/tree/master/0415-add-strings) |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Ashmit565/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3794-reverse-string-prefix](https://github.com/Ashmit565/DSA/tree/master/3794-reverse-string-prefix) |
 ## Linked List
 |  |
@@ -89,4 +91,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Ashmit565/DSA/tree/master/0672-bulb-switcher-ii) |
+## Greedy
+|  |
+| ------- |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Ashmit565/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 <!---LeetCode Topics End-->
