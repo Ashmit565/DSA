@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3345-smallest-divisible-digit-product-i](https://github.com/Ashmit565/DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Ashmit565/DSA/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ashmit565/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3733-minimum-time-to-complete-all-deliveries](https://github.com/Ashmit565/DSA/tree/master/3733-minimum-time-to-complete-all-deliveries) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ashmit565/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## String
 |  |
@@ -120,4 +121,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Ashmit565/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
+## Binary Search
+|  |
+| ------- |
+| [3733-minimum-time-to-complete-all-deliveries](https://github.com/Ashmit565/DSA/tree/master/3733-minimum-time-to-complete-all-deliveries) |
 <!---LeetCode Topics End-->
