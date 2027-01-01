@@ -127,5 +127,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Ashmit565/DSA/tree/master/0278-first-bad-version) |
 | [3733-minimum-time-to-complete-all-deliveries](https://github.com/Ashmit565/DSA/tree/master/3733-minimum-time-to-complete-all-deliveries) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Ashmit565/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
